@@ -1,0 +1,29 @@
+
+
+[required]{
+  border:2px solid red;
+}
+
+input[type="text"]{
+  background:#e8f0fe;
+
+}
+
+a[target="_blank"]{
+  color:orange;
+  font-weight:bold;
+
+}
+
+img[src$=png]{
+  border:2px solid greenyellow;
+  hieght:30px;
+}
+
+[data-role*=User]{
+  background-color: antiquewhite;
+}
+
+[title^=Tip]{
+  background-color: ;
+}
